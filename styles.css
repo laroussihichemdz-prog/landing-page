@@ -1,0 +1,219 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#1F2937;
+    color:white;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+/* ceci est la page complete en flex column elle contiendra les 3 parties*/
+.page{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+/* Ceci est la premiere partie  */
+.page-part1{
+    background-color:#1F2937;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 50px;
+    padding-right: 50px;
+    gap: 10px;
+    padding-bottom: 50px;
+
+}
+/* Ceci est le flex de la partie hero  */
+.page-part1-flex1{
+      display: flex;
+    flex-direction:column;  
+    width: 50%;
+}
+/* Ceci est la partie gauche du flex contient titre paragraphe et bouton */
+.Hero-title{
+    color: white;
+    font-size: 48px;  
+    font-family:roboto;  
+    font-weight: 900;
+}
+.Hero-subtitle{
+    color: white;
+    font-size: 18px;  
+    font-family:roboto;
+    padding-bottom: 10px;
+}
+button{
+  background-color: #3882F6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 32px;
+  font-size: 16px;
+  font-weight: bold;
+  width:150px;
+}
+/* Ceci est la partie droite du flex contient image*/
+.page-part1bis{
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(146, 148, 148);
+} 
+/* Ceci est la deuxieme partie de la page*/
+.page-part2{
+
+    display: flex;
+    flex-direction: column;
+     background-color: rgb(255, 255, 255);
+     justify-content: center;
+     align-items: center;
+     font-size: x-large;
+     gap: 10px;
+     padding: 120px;
+
+   
+}
+
+/* Ceci est le titre de la deuxieme partie de la page*/
+.page-part2-text{
+    font-family: roboto;
+    font-size: 20px;
+    color: #1f3725;
+    font-weight: 900;
+    padding-bottom: 10px;
+}
+
+/* Ceci est le flex contenant image et illustration*/
+.page-part2-flex{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+.page-part2-illustration{
+    display: flex;
+    flex-direction: column;
+    width: 120px;
+    text-align:justify;
+    justify-content: center;
+    font-family: roboto;
+    font-size: 12px;
+}
+.page-part2-image{
+    display: inline-block;
+    margin: auto;
+    border: #3882F6;
+    border-width: 3px;
+    border-style:solid;
+    border-radius: 10%;
+    width: 70px;
+    height:70px;
+    background-color: rgb(255, 255, 255);
+
+}
+
+/* Ceci est la partie 3 de la page*/
+.page-part3{
+    display: flex;
+    justify-content: center;  
+    background-color: gainsboro;
+     padding: 80px;
+}
+/* Ceci est le texte de la partie 3*/
+.page-part3-text{
+    display: flex;
+    flex-direction: column;
+     width: 600px;
+    justify-content: center;
+    align-items: center;
+    color: #222222;
+    font-size: 24px;
+    font-family: light italic;
+    font-style: italic;
+    
+}
+/* Ceci est la partie 4 de la page*/
+.page-part4{
+    display: flex;
+    justify-content: center;  
+    background-color: rgb(255, 253, 253);
+     justify-content: center;
+     align-items: center;
+         padding: 50px;
+}
+/* Ceci est le flex bleu partie 4 contient deux partie gauche et droite*/
+.page-part4-flex{
+    display: flex;
+    flex-direction: row;
+    background-color: #3882F6;
+      border-radius: 5px;
+    width: 650px;
+    height: 90px;
+    justify-content: center;
+    gap: 10px;
+}
+/* Ceci est le flex gauche du flex bleu principal*/
+.page-part4-flex-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+.page-part4-flex-right{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+/* Ceci est la partie droite du flex bleu principal */
+.button-part3{
+  background-color: #3882F6;
+  color: white;
+  border:solid;
+  border-color: white;
+  border-radius: 8px;
+  padding: 8px 32px;
+  font-size: 16px;
+  font-weight: bold;
+  width:150px; 
+}
+/* Ceci est le style des texts du flex bleu  */
+.part3-titreflex{
+    font-family: roboto;
+    font-size: 16px;
+    font-weight: 700;
+}
+.part3-soustitreflex{
+    font-family: roboto;
+    font-size: 14px;
+    font-weight: 500;
+}
+footer{
+    background-color: #1F2937;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+/* divers css*/
+.liens-menu{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+}
+
+a{
+    color: azure;
+    text-decoration: none;
+
+}
+ul{
+    list-style: none;
+}
